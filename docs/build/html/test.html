@@ -6,7 +6,7 @@
   <head>
     <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
     
-    <title>&lt;no title&gt; &mdash; Ripple $ documentation</title>
+    <title>Testing &mdash; Ripple $ documentation</title>
     
     <link rel="stylesheet" href="_static/alabaster.css" type="text/css" />
     <link rel="stylesheet" href="_static/pygments.css" type="text/css" />
@@ -24,8 +24,6 @@
     <script type="text/javascript" src="_static/underscore.js"></script>
     <script type="text/javascript" src="_static/doctools.js"></script>
     <link rel="top" title="Ripple $ documentation" href="index.html" />
-    <link rel="next" title="&lt;no title&gt;" href="bibliography.html" />
-    <link rel="prev" title="&lt;no title&gt;" href="implementation.html" />
    
   
   <meta name="viewport" content="width=device-width, initial-scale=0.9, maximum-scale=0.9">
@@ -38,12 +36,6 @@
         <li class="right" style="margin-right: 10px">
           <a href="genindex.html" title="General Index"
              accesskey="I">index</a></li>
-        <li class="right" >
-          <a href="bibliography.html" title="&lt;no title&gt;"
-             accesskey="N">next</a> |</li>
-        <li class="right" >
-          <a href="implementation.html" title="&lt;no title&gt;"
-             accesskey="P">previous</a> |</li>
         <li class="nav-item nav-item-0"><a href="index.html">Ripple $ documentation</a> &raquo;</li> 
       </ul>
     </div>  
@@ -53,23 +45,44 @@
         <div class="bodywrapper">
           <div class="body" role="main">
             
-  
+  <div class="section" id="testing">
+<h1>Testing<a class="headerlink" href="#testing" title="Permalink to this headline">¶</a></h1>
+<p>I have only used informal testing in the develoment of Ripple.
+What i mean by informal testing is that i defined a list of actions i did every time i flashed the app to the emulator and based on the outcome beign either: regression, accepted, failed, i debugged until the bugs went away.</p>
+<p>I used these actions during development to test the condition of the app:</p>
+<ul>
+<li><p class="first">Open and close the app repetitively</p>
+</li>
+<li><p class="first">Sign up and delete account</p>
+</li>
+<li><p class="first">Sign in and close app using task switch from android, open app and sign in again</p>
+</li>
+<li><p class="first">Sign up, close app, open app and sign in</p>
+</li>
+<li><dl class="first docutils">
+<dt>Sign in and</dt>
+<dd><ul class="first last simple">
+<li>Open contact list and close contact list</li>
+<li>Sign in, open contact list and add contact</li>
+<li>Open contacts list, enable, disable contact</li>
+<li>View MapFragment while a contact logs into another instance of the app. (check for communication)</li>
+</ul>
+</dd>
+</dl>
+</li>
+</ul>
+</div>
+
 
           </div>
         </div>
       </div>
       <div class="sphinxsidebar" role="navigation" aria-label="main navigation">
         <div class="sphinxsidebarwrapper">
-  <h4>Previous topic</h4>
-  <p class="topless"><a href="implementation.html"
-                        title="previous chapter">&lt;no title&gt;</a></p>
-  <h4>Next topic</h4>
-  <p class="topless"><a href="bibliography.html"
-                        title="next chapter">&lt;no title&gt;</a></p>
   <div role="note" aria-label="source link">
     <h3>This Page</h3>
     <ul class="this-page-menu">
-      <li><a href="_sources/conclusion.txt"
+      <li><a href="_sources/test.txt"
             rel="nofollow">Show Source</a></li>
     </ul>
    </div>
@@ -98,7 +111,7 @@
       &amp; <a href="https://github.com/bitprophet/alabaster">Alabaster 0.7.4</a>
       
       |
-      <a href="_sources/conclusion.txt"
+      <a href="_sources/test.txt"
           rel="nofollow">Page source</a></li>
     </div>
 
